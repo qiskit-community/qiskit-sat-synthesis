@@ -26,7 +26,7 @@ setup(
     description="Sat-based synthesis plugins for Qiskit",
     long_description=README,
     long_description_content_type="text/markdown",
-    license="Apache 2.0 License",
+    license_expression="Apache-2.0",
     author="Alexander Ivrii",
     author_email="alexi@il.ibm.com",
     packages=find_packages(),
